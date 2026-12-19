@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="btn_talk">কথা বলো</string>
+    <string name="btn_tasks">কাজ/রিমাইন্ডার</string>
+    <string name="btn_cctv">সিসিটিভি সহায়ক</string>
+
+    <string name="hello">নমস্কার! আমি জার্ভিস। আপনাকে কীভাবে সাহায্য করতে পারি?</string>
+    <string name="listening">বলুন, আমি শুনছি</string>
+    <string name="you_said">আপনি বললেন: %1$s</string>
+    <string name="soon_tasks">রিমাইন্ডার পরের ধাপে যোগ করব।</string>
+    <string name="soon_cctv">সিসিটিভি সহায়ক পরের ধাপে যোগ করব।</string>
+    <string name="no_bangla_voice">বাংলা ভয়েস পাওয়া যায়নি। ফোনের সেটিংসে Google Text-to-speech-এ বাংলা ভয়েস ডাউনলোড করুন।</string>
+    <string name="no_speech_app">এই ফোনে ভয়েস শোনার অ্যাপ নেই। Google অ্যাপ ইনস্টল করুন।</string>
+</resources>

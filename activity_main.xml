@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <Button
+        android:id="@+id/btnTalk"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:text="@string/btn_talk"
+        android:textSize="22sp" />
+
+    <Button
+        android:id="@+id/btnTasks"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/btn_tasks"
+        android:textSize="22sp" />
+
+    <Button
+        android:id="@+id/btnCctv"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/btn_cctv"
+        android:textSize="22sp" />
+</LinearLayout>
